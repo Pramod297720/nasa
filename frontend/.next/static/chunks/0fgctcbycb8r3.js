@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,72964,e=>{"use strict";var s=e.i(43476);e.i(71645);var l=e.i(5083);e.s(["default",0,({children:e})=>(0,s.jsxs)("div",{className:"min-h-screen flex flex-col",children:[(0,s.jsx)("main",{className:"flex-1",children:e}),(0,s.jsx)(l.default,{})]})])}]);

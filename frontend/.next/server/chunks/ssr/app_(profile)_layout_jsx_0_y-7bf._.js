@@ -1,0 +1,3 @@
+module.exports=[34987,a=>{"use strict";a.s(["default",()=>b]);let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/app/(profile)/layout.jsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/app/(profile)/layout.jsx","default")},28,a=>{"use strict";var b=a.i(34987);a.n(b)},38361,function(a){a.n(a.i(28))}];
+
+//# sourceMappingURL=app_%28profile%29_layout_jsx_0_y-7bf._.js.map

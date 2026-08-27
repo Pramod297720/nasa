@@ -1,0 +1,149 @@
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ ./app/(profile)/profile/ProfilePageClient.jsx
+Error:   x Unexpected token `ident`. Expected ... , *,  (, [, :, , ?, = or an identifier
+     ,-[E:\Nasa \Nasa NepalUpdatedFrontend-update\app\(profile)\profile\ProfilePageClient.jsx:193:1]
+ 190 |     const formData = {
+ 191 |       name: data.name,
+ 192 |       phone: data.phone || undefined,f
+ 193 |       gender: data.gender || undefined,
+     :       ^^^^^^
+ 194 |       dateOfBirth: data.dateOfBirth || undefined,
+ 195 |       addresses: data.addresses ? data.addresses.map(mapAddressToBackend) : [],
+ 196 |       panNumber: data.panNumber || undefined,
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/(profile)/profile/ProfilePageClient.jsx
+./app/(profile)/profile/page.jsx
+⨯ ./components/product/ProductCard.jsx
+Error:   x Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ,-[E:\Nasa \Nasa NepalUpdatedFrontend-update\components\product\ProductCard.jsx:340:1]
+ 337 |                       quantity >= availableQuantity
+ 338 |                         ? "bg-gray-50 text-gray-300 cursor-not-allowed"
+ 339 |                         : "bg-gray-50 hover:bg-gray-100 active:bg-gray-200 text-gray-600"
+ 340 |                     }`}
+     :                     ^
+ 341 |                     aria-label="Increase quantity"
+ 342 |                   >
+ 343 |                     <Plus className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+     `----
+  x Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ,-[E:\Nasa \Nasa NepalUpdatedFrontend-update\components\product\ProductCard.jsx:340:1]
+ 337 |                       quantity >= availableQuantity
+ 338 |                         ? "bg-gray-50 text-gray-300 cursor-not-allowed"
+ 339 |                         : "bg-gray-50 hover:bg-gray-100 active:bg-gray-200 text-gray-600"
+ 340 |                     }`}
+     :                       ^
+ 341 |                     aria-label="Increase quantity"
+ 342 |                   >
+ 343 |                     <Plus className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+     `----
+  x Unexpected token. Did you mean `{'>'}` or `&gt;`?
+     ,-[E:\Nasa \Nasa NepalUpdatedFrontend-update\components\product\ProductCard.jsx:342:1]
+ 339 |                         : "bg-gray-50 hover:bg-gray-100 active:bg-gray-200 text-gray-600"
+ 340 |                     }`}
+ 341 |                     aria-label="Increase quantity"
+ 342 |                   >
+     :                   ^
+ 343 |                     <Plus className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+ 344 |                   </button>
+ 345 |                 </div>
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/product/ProductCard.jsx
+./components/product/FeaturedProductsSection.jsx
+./app/(public)/HomePageClient.jsx
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+ 1: 00007FF67423711D 
+ 2: 00007FF67411181F 
+ 3: 00007FF6753895C6 
+ 4: 00007FF674D0D6E1 
+ 5: 00007FF6747DC79B 
+ 6: 00007FF67455BCC8 
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+ 7: 00007FF6754E0339 
+ 1: 00007FF67423711D 
+ 2: 00007FF67411181F 
+ 3: 00007FF6753895C6 
+ 4: 00007FF674D0D6E1 
+ 5: 00007FF6747DC79B 
+ 6: 00007FF6745488C6 
+ 8: 00007FF6754E0311 
+ 1: 00007FF67423711D 
+ 2: 00007FF67411181F 
+ 9: 00007FF6754E0311 
+ 7: 00007FF67455FC16 
+ 8: 00007FF675837CB8 
+10: 00007FF6754E0E61 
+ 3: 00007FF6753895C6 
+ 4: 00007FF674D0D6E1 
+ 5: 00007FF6747DC79B 
+ 6: 00007FF67575EC7D 
+ 7: 00007FF6757622D1 
+ 8: 00007FF675765540 
+11: 00007FF6754EA7B3 
+12: 00007FF6754E9695 
+13: 00007FF6754E7B95 
+14: 00007FF6754E7E7B 
+15: 00007FF6757C7152 
+16: 00007FF6754AC664 
+17: 00007FF6754A6E6C 
+18: 00007FF6754A064A 
+19: 00007FF674C88314 
+ 9: 00007FF67583CE90 
+ 9: 00007FF67576D888 
+20: 00007FF674C41C22 
+10: 00007FF67583B6B3 
+11: 00007FF67583AC7E 
+21: 00007FF674F124F5 
+10: 00007FF67576D0E2 
+11: 00007FF675519F1F 
+22: 00007FF674114540 
+12: 00007FF67587FBEF 
+13: 00007FF6754A69AF 
+14: 00007FF6754A064A 
+12: 00007FF67551B722 
+13: 00007FF675777A35 
+14: 00007FF6755A607A 
+15: 00007FF6755A5FC6 
+15: 00007FF674C88314 
+16: 00007FF674C41C22 
+17: 00007FF674F124F5 
+18: 00007FF674114540 
+19: 00007FF674297463 
+20: 00007FF675A94C2E 
+21: 00007FF8785FE957 
+22: 00007FF879B4AD6C RtlUserThreadStart+44
+16: 00007FF6754D570F 
+23: 00007FF674297463 
+24: 00007FF675A94C2E 
+25: 00007FF8785FE957 
+26: 00007FF879B4AD6C 
+17: 00007FF6754A8EB4 
